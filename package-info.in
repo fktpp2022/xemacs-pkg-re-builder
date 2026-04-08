@@ -1,0 +1,19 @@
+(re-builder
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority medium
+   category CATEGORY
+   dump nil
+   description "Interactive development tool for regular expressions."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (re-builder)
+   requires (REQUIRES)
+   type regular
+))
